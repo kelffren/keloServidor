@@ -1,0 +1,8 @@
+node_modules/
+meshcentral-data/
+meshcentral-files/
+meshcentral-backups/
+.env
+*.pem
+*.key
+*.pfx
